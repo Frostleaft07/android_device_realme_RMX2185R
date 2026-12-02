@@ -23,5 +23,5 @@
     "repository" : "HyperTeam/packages_apps_RealmeParts",
     "target_path": "packages/apps/RealmeParts",
     "branch"     : "lineage-18.1"
-  },
+  }
 ]
