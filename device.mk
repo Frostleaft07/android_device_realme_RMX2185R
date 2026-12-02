@@ -165,7 +165,8 @@ PRODUCT_SOONG_NAMESPACES += $(DEVICE_PATH)
 
 # Symbols
 PRODUCT_PACKAGES += \
-    libshim_showlogo
+    libshim_showlogo \
+    libshim_vtservice
 
 # Vendor overlay
 PRODUCT_COPY_FILES += \
